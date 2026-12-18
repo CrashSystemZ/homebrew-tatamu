@@ -3,3 +3,6 @@ contact_links:
   - name: License, payment or refund
     url: https://tatamu.io/account
     about: Please do not write about these here. Open your account, or write to support@tatamu.io.
+  - name: Security problem
+    url: https://github.com/CrashSystemZ/homebrew-tatamu/security/policy
+    about: Please do not describe it in a public issue. Write to support@tatamu.io.

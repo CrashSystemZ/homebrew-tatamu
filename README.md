@@ -71,6 +71,7 @@ This page is the place for both. Please look through the [open issues](https://g
 
 - **Something does not work?** [Report a problem](https://github.com/CrashSystemZ/homebrew-tatamu/issues/new?template=bug.yml). The version of Tatamu (Settings → General), the version of macOS and the steps are what helps most.
 - **Something is missing?** [Suggest an idea](https://github.com/CrashSystemZ/homebrew-tatamu/issues/new?template=idea.yml). Tell us what you were trying to do; that says more than a ready solution.
+- **A security problem?** Not here, please: [write to us](SECURITY.md).
 - **A license, a payment or a refund?** Write to [support@tatamu.io](mailto:support@tatamu.io), or open [your account](https://tatamu.io/account).
 
 > [!IMPORTANT]

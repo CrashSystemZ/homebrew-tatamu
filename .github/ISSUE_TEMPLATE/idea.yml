@@ -1,0 +1,16 @@
+name: Idea
+description: Something Tatamu could do, or do better
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The task itself, and how you manage it today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Tatamu help?
+      description: Leave it empty if you have no particular solution in mind.

@@ -1,0 +1,37 @@
+name: Problem
+description: Something does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. This page is public: please leave out your license key and do not attach archives with private files.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead. The exact text of a message helps, and so does a screenshot.
+    validations:
+      required: true
+  - type: input
+    id: archive
+    attributes:
+      label: Which archive?
+      description: The format and roughly the size, and the program that made it if you know.
+      placeholder: RAR, 2 GB, made by WinRAR
+  - type: input
+    id: version
+    attributes:
+      label: Version of Tatamu
+      description: Settings → General
+      placeholder: 1.0.3 (4)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Version of macOS
+      description: Apple menu → About This Mac
+      placeholder: "27.3"
+    validations:
+      required: true

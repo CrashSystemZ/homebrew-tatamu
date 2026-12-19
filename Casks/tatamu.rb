@@ -1,6 +1,6 @@
 cask "tatamu" do
-  version "1.0.5"
-  sha256 "ce2a42dcf4ed9004052c8ccfb5859bd87090545b790d83ca13771a6192957d9d"
+  version "1.0.6"
+  sha256 "4d592ca926476f2130f3c6c9b724efe6c98c50460f259019eba436aeaa212261"
 
   url "https://tatamu.io/download/Tatamu-#{version}.zip"
   name "Tatamu"

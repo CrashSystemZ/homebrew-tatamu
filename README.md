@@ -1,33 +1,30 @@
 <div align="center">
 
-<img src=".github/images/icon.png" width="112" alt="Tatamu's icon">
-
-# Tatamu
-
-**RAR, 7z and ZIP. Right in Finder.**
+<picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/images/hero-still.webp"><img src=".github/images/hero.webp" width="838" alt="Tatamu. RAR, 7z and ZIP. Right in Finder. A double-click on photos.rar puts the folder photos next to it."></picture>
 
 No separate archive window: unpack with a double-click, open and edit archives as ordinary folders, compress from the right-click menu.
 
-[**Download**](https://tatamu.io) · [What's new](https://github.com/CrashSystemZ/homebrew-tatamu/releases) · [Report a problem](https://github.com/CrashSystemZ/homebrew-tatamu/issues/new?template=bug.yml) · [Suggest an idea](https://github.com/CrashSystemZ/homebrew-tatamu/issues/new?template=idea.yml)
+<a href="https://tatamu.io"><img src=".github/images/download.png" width="232" alt="Download for macOS"></a>
 
-<img src=".github/images/finder.png" width="820" alt="A RAR archive in Finder with its extracted folder next to it">
+Free for 14 days · macOS Tahoe or later · Apple silicon
+
+[What's new](https://github.com/CrashSystemZ/homebrew-tatamu/releases) · [Report a problem](https://github.com/CrashSystemZ/homebrew-tatamu/issues/new?template=bug.yml) · [Suggest an idea](https://github.com/CrashSystemZ/homebrew-tatamu/issues/new?template=idea.yml)
 
 </div>
 
 ## What it does
 
-<table>
-<tr>
-<td width="33%"><img src=".github/images/extract.png" alt="photos.rar becomes the folder photos"></td>
-<td width="33%"><img src=".github/images/update.png" alt="Tatamu asks whether to update the archive"></td>
-<td width="33%"><img src=".github/images/compress.png" alt="The right-click menu with Compress to ZIP, RAR and 7z"></td>
-</tr>
-<tr valign="top">
-<td><b>Double-click</b><br>The archive unpacks next to itself, as macOS does with ZIP, and now with RAR, 7z and split archives too.</td>
-<td><b>Open as a folder</b><br>The archive opens in Finder like a disk. Change a file inside, and Tatamu offers to put it back into the archive.</td>
-<td><b>Right-click</b><br>Compress to RAR, 7z or ZIP, with a password or split into volumes if you want.</td>
-</tr>
-</table>
+<div align="center">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/images/unpack-still.webp"><img src=".github/images/unpack.webp" width="49%" alt="Double-click. The archive unpacks next to itself, just like macOS handles ZIP."></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/images/folders-still.webp"><img src=".github/images/folders.webp" width="49%" alt="Open RAR, 7z and ZIP as ordinary folders, right in Finder’s sidebar."></picture>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/images/update-still.webp"><img src=".github/images/update.webp" width="49%" alt="Change a file inside, and Tatamu offers to put it back."></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset=".github/images/compress-still.webp"><img src=".github/images/compress.webp" width="49%" alt="Right-click to compress to RAR, 7z or ZIP. Passwords and split volumes are optional."></picture>
+
+</div>
+
+- **Double-click.** The archive unpacks next to itself, as macOS does with ZIP, and now with RAR, 7z and split archives too.
+- **Open as a folder.** The archive opens in Finder like a disk. Change a file inside, and Tatamu offers to put it back into the archive.
+- **Right-click.** Compress to RAR, 7z or ZIP, with a password or split into volumes if you want.
 
 | | Formats |
 |---|---|
@@ -35,6 +32,12 @@ No separate archive window: unpack with a double-click, open and edit archives a
 | Also opens | `jar` `tar` `gz` `bz2` `xz` `zst`, and split archives such as `.part1.rar` and `.7z.001` |
 
 Archives made by Tatamu are ordinary RAR5, 7z and ZIP files: WinRAR and 7-Zip on Windows open them like any other. Your files and their names never leave your Mac.
+
+<div align="center">
+
+<img src=".github/images/facts.webp" width="838" alt="Feels like Apple built it in. Your files: local only, never uploaded. On disk: under 10 MB. Dock icon: none, it’s a Finder extension. Works offline for 14 days between license checks.">
+
+</div>
 
 ## Install
 

@@ -41,9 +41,10 @@ Archives made by Tatamu are ordinary RAR5, 7z and ZIP files: WinRAR and 7-Zip on
 
 ## Install
 
-With [Homebrew](https://brew.sh):
+With [Homebrew](https://brew.sh). The first line, needed once, tells it to trust this repository:
 
 ```sh
+brew trust --tap crashsystemz/tatamu
 brew install --cask crashsystemz/tatamu/tatamu
 ```
 

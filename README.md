@@ -25,13 +25,14 @@ Free for 14 days · macOS Tahoe or later · Apple silicon
 - **Double-click.** The archive unpacks next to itself, as macOS does with ZIP, and now with RAR, 7z and split archives too.
 - **Open as a folder.** The archive opens in Finder like a disk. Change a file inside, and Tatamu offers to put it back into the archive.
 - **Right-click.** Compress to RAR, 7z or ZIP, with a password or split into volumes if you want.
+- **Test.** Drop archives on Test Archive to check them for damage without unpacking.
 
 | | Formats |
 |---|---|
-| Creates, opens and edits | `rar` `7z` `zip` |
-| Also opens | `jar` `tar` `gz` `bz2` `xz` `zst`, and split archives such as `.part1.rar` and `.7z.001` |
+| Creates, opens and edits | `rar` `7z` `zip` `tar.gz` `tar.zst` |
+| Opens and edits | `jar` `tar` `tar.bz2` `tar.xz`, single `gz` `bz2` `xz` `zst` files, and split archives such as `.part1.rar` and `.7z.001` |
 
-Archives made by Tatamu are ordinary RAR5, 7z and ZIP files: WinRAR and 7-Zip on Windows open them like any other. Your files and their names never leave your Mac.
+The RAR, 7z and ZIP archives Tatamu makes are ordinary ones: WinRAR and 7-Zip on Windows open them like any other. An old RAR (before version 5) is saved as RAR5 when you change it. Your files and their names never leave your Mac.
 
 <div align="center">
 
